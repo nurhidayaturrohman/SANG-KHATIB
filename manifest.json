@@ -1,0 +1,20 @@
+{
+  "name": "Sang Khatib — 250 Naskah Khutbah",
+  "short_name": "Sang Khatib",
+  "description": "Kumpulan 250 naskah khutbah Jumat setahun penuh, siap offline tanpa internet.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1C2E4A",
+  "theme_color": "#1C2E4A",
+  "orientation": "portrait",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
